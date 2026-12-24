@@ -1,0 +1,15 @@
+CREATE TABLE timetable_entries (
+  id INTEGER PRIMARY KEY,
+  day INTEGER NOT NULL,
+  CHECK (day BETWEEN 1 AND 5)
+
+  period INTEGER NOT NULL,
+  title VARCHAR(100) NOT NULL,
+  room TEXT
+
+  created_at TIMESTAMP NOT NULL
+    DEFAULT CURRENT_TIMESTAMP
+  UNIQUE (day, period)
+
+  
+);
